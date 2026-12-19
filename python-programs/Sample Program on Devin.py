@@ -1,1 +1,1 @@
-This is a sample Python program that is coded on Devin AI.
+This is a sample Python program that was coded on Devin AI.
